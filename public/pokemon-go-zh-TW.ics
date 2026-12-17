@@ -16,67 +16,8 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-
- league-edition@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
-DTSTART;TZID=Asia/Taipei:20261209T050000
-DTEND;TZID=Asia/Taipei:20261216T050000
-SUMMARY:GO對戰聯盟｜Great League: Mega Edition and Mountain Cup: Great
-  League Edition | Daydream Destinations
-DESCRIPTION:GO對戰聯盟｜Great League: Mega Edition and Mountain Cup: G
- reat League Edition | Daydream Destinations\n英文原名：Great League:
-  Mega Edition and Mountain Cup: Great League Edition | Daydream Destinatio
- ns\n活動分類：GO對戰聯盟\n台灣時間：2026/12/09 05:00 ～ 202
- 6/12/16 05:00\nLeek Duck 詳情：https://leekduck.com/events/gbl-daydream
- -destinations_great-league-mega-edition_mountain-cup-great-league-edition/
- \n資料來源：Pokémon GO 官方公告、Leek Duck、ScrapedDuck\n非 P
- okémon GO 官方服務；免費、無廣告。
-URL:https://leekduck.com/events/gbl-daydream-destinations_great-league-mega
- -edition_mountain-cup-great-league-edition/
-CATEGORIES:GO對戰聯盟
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mega-gengar-in-mega-raids-december-2026@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
-DTSTART;TZID=Asia/Taipei:20261209T060000
-DTEND;TZID=Asia/Taipei:20261215T220000
-SUMMARY:團體戰｜Mega Gengar in Mega Raids
-DESCRIPTION:團體戰｜Mega Gengar in Mega Raids\n英文原名：Mega Geng
- ar in Mega Raids\n活動分類：團體戰\n台灣時間：2026/12/09 06:0
- 0 ～ 2026/12/15 22:00\nLeek Duck 詳情：https://leekduck.com/events/meg
- a-gengar-in-mega-raids-december-2026/\n資料來源：Pokémon GO 官方
- 公告、Leek Duck、ScrapedDuck\n非 Pokémon GO 官方服務；免費、
- 無廣告。
-URL:https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/
-CATEGORIES:團體戰
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:pokemon-champions-celebration-5-star-raid-battles-december-2026@pokemon
- -go-tw-calendar
-DTSTAMP:20261216T210334Z
-DTSTART;TZID=Asia/Taipei:20261209T060000
-DTEND;TZID=Asia/Taipei:20261215T220000
-SUMMARY:團體戰｜Pokémon Champions Celebration 5-star Raid Battles
-DESCRIPTION:團體戰｜Pokémon Champions Celebration 5-star Raid Battles\
- n英文原名：Pokémon Champions Celebration 5-star Raid Battles\n活動
- 分類：團體戰\n台灣時間：2026/12/09 06:00 ～ 2026/12/15 22:00\n
- Leek Duck 詳情：https://leekduck.com/events/pokemon-champions-celebrati
- on-5-star-raid-battles-december-2026/\n資料來源：Pokémon GO 官方
- 公告、Leek Duck、ScrapedDuck\n非 Pokémon GO 官方服務；免費、
- 無廣告。
-URL:https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-b
- attles-december-2026/
-CATEGORIES:團體戰
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:raidhour20261216@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20261216T180000
 DTEND;TZID=Asia/Taipei:20261216T190000
 SUMMARY:團體戰時刻｜Ho-Oh Raid Hour
@@ -92,7 +33,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-geminids-2026@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20261211T170000
 DTEND;TZID=Asia/Taipei:20261216T235900
 SUMMARY:遊戲活動｜Minior Showers: Geminids 2026
@@ -109,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2026-12-17@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20261217T180000
 DTEND;TZID=Asia/Taipei:20261217T190000
 SUMMARY:聚焦時刻｜Bergmite Spotlight Hour
@@ -126,7 +67,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:clone-special-raid-day-2026@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20261219T000000
 DTEND;TZID=Asia/Taipei:20261219T235900
 SUMMARY:複製特別團體戰日
@@ -144,7 +85,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:choose-your-path-daydream-destinations-2026-12-15@pokemon-go-tw-calenda
  r
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20261215T100000
 DTEND;TZID=Asia/Taipei:20261221T200000
 SUMMARY:遊戲活動｜Choose Your Path: Daydream Destinations (December 15
@@ -164,7 +105,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2026-12-21@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20261221T060000
 DTEND;TZID=Asia/Taipei:20261221T210000
 SUMMARY:極巨星期一｜Dynamax Alolan Sandshrew during Max Monday
@@ -182,7 +123,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-l
  eague-edition@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20261216T050000
 DTEND;TZID=Asia/Taipei:20261223T050000
 SUMMARY:GO對戰聯盟｜Ultra League: Mega Edition and Holiday Cup: Great
@@ -203,7 +144,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ho-oh-in-5-star-raid-battles-december-2026@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20261216T060000
 DTEND;TZID=Asia/Taipei:20261222T220000
 SUMMARY:團體戰｜Ho-Oh in 5-star Raid Battles
@@ -220,7 +161,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-skarmory-in-mega-raids-december-2026@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20261216T060000
 DTEND;TZID=Asia/Taipei:20261222T220000
 SUMMARY:團體戰｜Mega Skarmory in Mega Raids
@@ -237,7 +178,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20261223@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20261223T180000
 DTEND;TZID=Asia/Taipei:20261223T190000
 SUMMARY:團體戰時刻｜Lugia Raid Hour
@@ -253,7 +194,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2026-12-24@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20261224T180000
 DTEND;TZID=Asia/Taipei:20261224T190000
 SUMMARY:聚焦時刻｜Delibird Spotlight Hour
@@ -270,7 +211,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:chingling-hatch-day-2026@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20261226T110000
 DTEND;TZID=Asia/Taipei:20261226T170000
 SUMMARY:鈴鐺響孵化日
@@ -287,7 +228,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-holiday-2026@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20261222T100000
 DTEND;TZID=Asia/Taipei:20261228T200000
 SUMMARY:冬日假期
@@ -304,7 +245,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-gift-timed-research@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20261225T000000
 DTEND;TZID=Asia/Taipei:20261228T200000
 SUMMARY:遊戲活動｜Holiday Gift Timed Research
@@ -321,7 +262,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2026-12-28@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20261228T060000
 DTEND;TZID=Asia/Taipei:20261228T210000
 SUMMARY:Max Monday：極巨鯉魚王
@@ -338,7 +279,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-
  league-edition@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20261223T050000
 DTEND;TZID=Asia/Taipei:20261230T050000
 SUMMARY:GO對戰聯盟｜Master League: Mega Edition and Holiday Cup: Great
@@ -359,7 +300,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lugia-in-5-star-raid-battles-december-2026@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20261223T060000
 DTEND;TZID=Asia/Taipei:20261229T220000
 SUMMARY:團體戰｜Lugia in 5-star Raid Battles
@@ -376,7 +317,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-glalie-in-mega-raids-december-2026@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20261223T060000
 DTEND;TZID=Asia/Taipei:20261229T220000
 SUMMARY:團體戰｜Mega Glalie in Mega Raids
@@ -393,7 +334,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20261230@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20261230T180000
 DTEND;TZID=Asia/Taipei:20261230T190000
 SUMMARY:團體戰時刻｜Tornadus (Therian Forme)\, Thundurus (Therian For
@@ -412,7 +353,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2026-12-31@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20261231T180000
 DTEND;TZID=Asia/Taipei:20261231T190000
 SUMMARY:聚焦時刻｜Plusle and Minun Spotlight Hour
@@ -429,7 +370,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:duolingo-timed-research-2026@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20261117T100000
 DTEND;TZID=Asia/Taipei:20261231T235900
 SUMMARY:遊戲活動｜Pokémon GO and Duolingo Timed Research
@@ -446,7 +387,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:january-communitydayclassic2027@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270102T140000
 DTEND;TZID=Asia/Taipei:20270102T170000
 SUMMARY:社群日｜Treecko Community Day Classic
@@ -463,7 +404,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:earn-xp-every-day@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20261215T100000
 DTEND;TZID=Asia/Taipei:20270103T100000
 SUMMARY:遊戲活動｜Earn XP Every Day
@@ -479,7 +420,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:new-years-2027@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20261229T100000
 DTEND;TZID=Asia/Taipei:20270104T200000
 SUMMARY:新年2027
@@ -496,7 +437,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2027-01-04@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270104T060000
 DTEND;TZID=Asia/Taipei:20270104T210000
 SUMMARY:極巨星期一｜Dynamax Roggenrola during Max Monday
@@ -513,7 +454,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:go-pass-december-2026@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20261201T100000
 DTEND;TZID=Asia/Taipei:20270105T100000
 SUMMARY:GO Pass：12月
@@ -531,7 +472,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-e
  dition_master-league-mega-edition-split-2@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20261230T050000
 DTEND;TZID=Asia/Taipei:20270106T050000
 SUMMARY:GO對戰聯盟｜Great League: Mega Edition\, Ultra League: Mega Ed
@@ -553,7 +494,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shadow-dialga-in-shadow-raids-december-2026@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20261202T060000
 DTEND;TZID=Asia/Taipei:20270105T220000
 SUMMARY:團體戰｜Shadow Dialga in Shadow Raids
@@ -571,7 +512,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-falinks-in-mega-raids-december-2026@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20261230T060000
 DTEND;TZID=Asia/Taipei:20270105T220000
 SUMMARY:團體戰｜Mega Falinks in Mega Raids
@@ -589,7 +530,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-decem
  ber-2026@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20261230T060000
 DTEND;TZID=Asia/Taipei:20270105T220000
 SUMMARY:團體戰｜Tornadus\, Thundurus\, and Landorus (Therian Formes) in
@@ -610,7 +551,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20270106@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270106T180000
 DTEND;TZID=Asia/Taipei:20270106T190000
 SUMMARY:團體戰時刻｜Mega Latios Raid Hour
@@ -626,7 +567,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2027-01-07@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270107T180000
 DTEND;TZID=Asia/Taipei:20270107T190000
 SUMMARY:聚焦時刻｜Machop Spotlight Hour
@@ -642,7 +583,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:super-mega-raid-day-january-2027@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270109T140000
 DTEND;TZID=Asia/Taipei:20270109T170000
 SUMMARY:遊戲活動｜Super Mega Raid Day
@@ -658,7 +599,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-marathon-warming-up-2027@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270105T100000
 DTEND;TZID=Asia/Taipei:20270111T200000
 SUMMARY:冬季遠足：暖身
@@ -676,7 +617,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2027-01-11@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270111T060000
 DTEND;TZID=Asia/Taipei:20270111T210000
 SUMMARY:極巨星期一｜Dynamax Slowpoke during Max Monday
@@ -694,7 +635,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_great-league-mega-edition_fighting-cup-great-
  league-edition@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270106T050000
 DTEND;TZID=Asia/Taipei:20270113T050000
 SUMMARY:GO對戰聯盟｜Great League: Mega Edition and Fighting Cup: Great
@@ -715,7 +656,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-latios-in-mega-raids-january-2027@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270106T060000
 DTEND;TZID=Asia/Taipei:20270112T220000
 SUMMARY:團體戰｜Mega Latios in Mega Raids
@@ -732,7 +673,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20270113@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270113T180000
 DTEND;TZID=Asia/Taipei:20270113T190000
 SUMMARY:團體戰時刻｜Mega Latias Raid Hour
@@ -748,7 +689,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2027-01-14@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270114T180000
 DTEND;TZID=Asia/Taipei:20270114T190000
 SUMMARY:聚焦時刻｜Shroomish Spotlight Hour
@@ -765,7 +706,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-x-adidas-2026@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20260925T100000
 DTEND;TZID=Asia/Taipei:20270115T200000
 SUMMARY:限時調查
@@ -782,7 +723,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:january-communityday2027@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270116T140000
 DTEND;TZID=Asia/Taipei:20270116T170000
 SUMMARY:社群日｜Charcadet Community Day
@@ -799,7 +740,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:choose-your-path-daydream-destinations-2027-01-12@pokemon-go-tw-calenda
  r
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270112T100000
 DTEND;TZID=Asia/Taipei:20270118T200000
 SUMMARY:遊戲活動｜Choose Your Path: Daydream Destinations (January 12\
@@ -819,7 +760,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2027-01-18@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270118T060000
 DTEND;TZID=Asia/Taipei:20270118T210000
 SUMMARY:極巨星期一｜Dynamax Mareanie during Max Monday
@@ -837,7 +778,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_ultra-league-mega-edition_jungle-cup-great-le
  ague-edition@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270113T050000
 DTEND;TZID=Asia/Taipei:20270120T050000
 SUMMARY:GO對戰聯盟｜Ultra League: Mega Edition and Jungle Cup: Great L
@@ -858,7 +799,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-latias-in-mega-raids-january-2027@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270113T060000
 DTEND;TZID=Asia/Taipei:20270119T220000
 SUMMARY:團體戰｜Mega Latias in Mega Raids
@@ -875,7 +816,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20270120@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270120T180000
 DTEND;TZID=Asia/Taipei:20270120T190000
 SUMMARY:團體戰時刻｜Raikou\, Entei\, and Suicune Raid Hour
@@ -892,7 +833,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2027-01-21@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270121T180000
 DTEND;TZID=Asia/Taipei:20270121T190000
 SUMMARY:聚焦時刻｜Goldeen\, Remoraid\, and Finneon Spotlight Hour
@@ -909,7 +850,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:max-battle-day-january-2027@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270123T140000
 DTEND;TZID=Asia/Taipei:20270123T170000
 SUMMARY:極巨對戰｜Max Battle Day
@@ -925,7 +866,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gone-fishing-2027@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270119T100000
 DTEND;TZID=Asia/Taipei:20270125T200000
 SUMMARY:遊戲活動｜Gone Fishing
@@ -941,7 +882,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2027-01-25@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270125T060000
 DTEND;TZID=Asia/Taipei:20270125T210000
 SUMMARY:極巨星期一｜Dynamax Trapinch during Max Monday
@@ -959,7 +900,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_master-league-mega-edition_master-league@poke
  mon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270120T050000
 DTEND;TZID=Asia/Taipei:20270127T050000
 SUMMARY:GO對戰聯盟｜Master League: Mega Edition and Master League | Da
@@ -979,7 +920,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-mawile-in-mega-raids-january-2027@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270120T060000
 DTEND;TZID=Asia/Taipei:20270126T220000
 SUMMARY:團體戰｜Mega Mawile in Mega Raids
@@ -997,7 +938,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:raikou-entei-suicune-in-5-star-raid-battles-january-2027@pokemon-go-tw-
  calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270120T060000
 DTEND;TZID=Asia/Taipei:20270126T220000
 SUMMARY:團體戰｜Raikou\, Entei\, and Suicune in 5-star Raid Battles
@@ -1016,7 +957,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20270127@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270127T180000
 DTEND;TZID=Asia/Taipei:20270127T190000
 SUMMARY:團體戰時刻｜Reshiram Raid Hour
@@ -1032,7 +973,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2027-01-28@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270128T180000
 DTEND;TZID=Asia/Taipei:20270128T190000
 SUMMARY:聚焦時刻｜Stunky Spotlight Hour
@@ -1048,7 +989,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:super-mega-raid-day-january-30-2027@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270130T140000
 DTEND;TZID=Asia/Taipei:20270130T170000
 SUMMARY:遊戲活動｜Super Mega Raid Day
@@ -1066,7 +1007,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:choose-your-path-daydream-destinations-2027-01-26@pokemon-go-tw-calenda
  r
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270126T100000
 DTEND;TZID=Asia/Taipei:20270201T200000
 SUMMARY:遊戲活動｜Choose Your Path: Daydream Destinations (January 26\
@@ -1087,7 +1028,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-e
  dition_master-league-mega-edition-split-3@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270127T050000
 DTEND;TZID=Asia/Taipei:20270203T050000
 SUMMARY:GO對戰聯盟｜Great League: Mega Edition\, Ultra League: Mega Ed
@@ -1109,7 +1050,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shadow-palkia-in-shadow-raids-january-2027@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270106T060000
 DTEND;TZID=Asia/Taipei:20270202T220000
 SUMMARY:暗影帕路奇亞團體戰
@@ -1126,7 +1067,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-steelix-in-mega-raids-january-2027@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270127T060000
 DTEND;TZID=Asia/Taipei:20270202T220000
 SUMMARY:團體戰｜Mega Steelix in Mega Raids
@@ -1143,7 +1084,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:reshiram-in-5-star-raid-battles-january-2027@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270127T060000
 DTEND;TZID=Asia/Taipei:20270202T220000
 SUMMARY:團體戰｜Reshiram in 5-star Raid Battles
@@ -1161,7 +1102,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:february-communityday2027@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270206T140000
 DTEND;TZID=Asia/Taipei:20270206T170000
 SUMMARY:社群日｜February Community Day
@@ -1178,7 +1119,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_great-league-mega-edition_master-league@pokem
  on-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270203T050000
 DTEND;TZID=Asia/Taipei:20270210T050000
 SUMMARY:GO對戰聯盟｜Great League: Mega Edition and Master League | Day
@@ -1198,7 +1139,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:raid-day-february-2027@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270213T140000
 DTEND;TZID=Asia/Taipei:20270213T170000
 SUMMARY:遊戲活動｜Raid Day
@@ -1215,7 +1156,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_ultra-league-mega-edition_love-cup-great-leag
  ue-edition_2027-go-euic-cup@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270210T050000
 DTEND;TZID=Asia/Taipei:20270217T050000
 SUMMARY:GO對戰聯盟｜Ultra League: Mega Edition\, Love Cup: Great Leagu
@@ -1237,7 +1178,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-go-tour-alola-kaohsiung-2027@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270219T090000
 DTEND;TZID=Asia/Taipei:20270221T170000
 SUMMARY:遊戲活動｜Pokémon GO Tour: Alola - Kaohsiung 2027
@@ -1254,7 +1195,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ultra-night-pokemon-go-tour-alola-kaohsiung-2027@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270219T170000
 DTEND;TZID=Asia/Taipei:20270221T190000
 SUMMARY:遊戲活動｜Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2
@@ -1274,7 +1215,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-go-tour-alola-los-angeles-2027@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270220T010000
 DTEND;TZID=Asia/Taipei:20270222T090000
 SUMMARY:遊戲活動｜Pokémon GO Tour: Alola - Los Angeles 2027
@@ -1292,7 +1233,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:choose-your-path-daydream-destinations-2027-02-16@pokemon-go-tw-calenda
  r
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270216T100000
 DTEND;TZID=Asia/Taipei:20270221T200000
 SUMMARY:遊戲活動｜Choose Your Path: Daydream Destinations (February 16
@@ -1313,7 +1254,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ultra-night-pokemon-go-tour-alola-los-angeles-2027@pokemon-go-tw-calend
  ar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270220T100000
 DTEND;TZID=Asia/Taipei:20270222T120000
 SUMMARY:遊戲活動｜Ultra Night at Pokémon GO Tour: Alola - Los Angeles
@@ -1334,7 +1275,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_master-league-mega-edition_mega-catch-cup-gre
  at-league-edition_2027-go-euic-cup@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270217T050000
 DTEND;TZID=Asia/Taipei:20270224T050000
 SUMMARY:GO對戰聯盟｜Master League: Mega Edition\, Mega Catch Cup: Grea
@@ -1356,7 +1297,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-go-tour-alola-global-2027@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270227T100000
 DTEND;TZID=Asia/Taipei:20270228T180000
 SUMMARY:遊戲活動｜Pokémon GO Tour: Alola - Global 2027
@@ -1373,7 +1314,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:season-25-daydream-destinations@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20261201T100000
 DTEND;TZID=Asia/Taipei:20270301T100000
 SUMMARY:遊戲活動｜Daydream Destinations
@@ -1392,7 +1333,7 @@ BEGIN:VEVENT
 UID:gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-e
  dition_master-league-mega-edition_mega-catch-cup-great-league-edition@poke
  mon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270224T050000
 DTEND;TZID=Asia/Taipei:20270303T050000
 SUMMARY:GO對戰聯盟｜Great League: Mega Edition\, Ultra League: Mega Ed
@@ -1418,7 +1359,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-eta-aquariids-2027@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270503T170000
 DTEND;TZID=Asia/Taipei:20270508T235900
 SUMMARY:遊戲活動｜Minior Showers: Eta Aquariids 2027
@@ -1435,7 +1376,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-southern-delta-aquariids-2027@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270728T170000
 DTEND;TZID=Asia/Taipei:20270802T235900
 SUMMARY:遊戲活動｜Minior Showers: Southern Delta Aquariids 2027
@@ -1453,7 +1394,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-perseids-2027@pokemon-go-tw-calendar
-DTSTAMP:20261216T210334Z
+DTSTAMP:20261217T055105Z
 DTSTART;TZID=Asia/Taipei:20270810T170000
 DTEND;TZID=Asia/Taipei:20270815T235900
 SUMMARY:遊戲活動｜Minior Showers: Perseids 2027
