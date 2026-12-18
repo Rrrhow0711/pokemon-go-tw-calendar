@@ -1616,7 +1616,7 @@
     "found": true,
     "title": "鈴鐺響孵化日",
     "officialUrl": "https://pokemongo.com/zh-Hant/news/chingling-hatch-day-2026",
-    "fetchedAt": "2026-12-11T15:04:10.336Z",
+    "fetchedAt": "2026-12-18T21:58:28.853Z",
     "confidence": 1
   },
   "ultra-night-pokemon-go-tour-alola-kaohsiung-2027": {
@@ -1634,13 +1634,13 @@
   "max-mondays-2027-01-04": {
     "eventID": "max-mondays-2027-01-04",
     "found": false,
-    "fetchedAt": "2026-12-17T13:01:25.980Z",
+    "fetchedAt": "2026-12-18T21:58:28.853Z",
     "confidence": 1
   },
   "earn-xp-every-day": {
     "eventID": "earn-xp-every-day",
     "found": false,
-    "fetchedAt": "2026-12-17T13:01:25.980Z",
+    "fetchedAt": "2026-12-18T21:58:28.853Z",
     "confidence": 1
   },
   "winter-marathon-warming-up-2027": {
@@ -1654,121 +1654,123 @@
   "pokemonspotlighthour2027-01-07": {
     "eventID": "pokemonspotlighthour2027-01-07",
     "found": false,
-    "fetchedAt": "2026-12-17T13:01:25.980Z",
+    "fetchedAt": "2026-12-18T21:58:28.853Z",
     "confidence": 1
   },
   "holiday-gift-timed-research": {
     "eventID": "holiday-gift-timed-research",
     "found": false,
-    "fetchedAt": "2026-12-17T13:01:25.980Z",
+    "fetchedAt": "2026-12-18T21:58:28.853Z",
     "confidence": 1
   },
   "raidhour20270106": {
     "eventID": "raidhour20270106",
     "found": false,
-    "fetchedAt": "2026-12-17T13:01:25.980Z",
+    "fetchedAt": "2026-12-18T21:58:28.853Z",
     "confidence": 1
   },
   "max-mondays-2027-01-11": {
     "eventID": "max-mondays-2027-01-11",
     "found": false,
-    "fetchedAt": "2026-12-17T13:01:25.980Z",
+    "fetchedAt": "2026-12-18T21:58:28.853Z",
     "confidence": 1
   },
   "max-mondays-2027-01-18": {
     "eventID": "max-mondays-2027-01-18",
     "found": false,
-    "fetchedAt": "2026-12-17T13:01:25.980Z",
+    "fetchedAt": "2026-12-18T21:58:28.853Z",
     "confidence": 1
   },
   "mega-latios-in-mega-raids-january-2027": {
     "eventID": "mega-latios-in-mega-raids-january-2027",
     "found": false,
-    "fetchedAt": "2026-12-17T13:01:25.980Z",
+    "fetchedAt": "2026-12-18T21:58:28.853Z",
     "confidence": 1
   },
   "pokemonspotlighthour2027-01-14": {
     "eventID": "pokemonspotlighthour2027-01-14",
     "found": false,
-    "fetchedAt": "2026-12-17T13:01:25.980Z",
+    "fetchedAt": "2026-12-18T21:58:28.853Z",
     "confidence": 1
   },
   "mega-latias-in-mega-raids-january-2027": {
     "eventID": "mega-latias-in-mega-raids-january-2027",
     "found": false,
-    "fetchedAt": "2026-12-17T13:01:25.980Z",
+    "fetchedAt": "2026-12-18T21:58:28.853Z",
     "confidence": 1
   },
   "raidhour20270120": {
     "eventID": "raidhour20270120",
     "found": false,
-    "fetchedAt": "2026-12-17T13:01:25.980Z",
+    "fetchedAt": "2026-12-18T21:58:28.853Z",
     "confidence": 1
   },
   "pokemonspotlighthour2027-01-21": {
     "eventID": "pokemonspotlighthour2027-01-21",
     "found": false,
-    "fetchedAt": "2026-12-17T13:01:25.980Z",
+    "fetchedAt": "2026-12-18T21:58:28.853Z",
     "confidence": 1
   },
   "mega-mawile-in-mega-raids-january-2027": {
     "eventID": "mega-mawile-in-mega-raids-january-2027",
     "found": false,
-    "fetchedAt": "2026-12-17T13:01:25.980Z",
+    "fetchedAt": "2026-12-18T21:58:28.853Z",
     "confidence": 1
   },
   "max-mondays-2027-01-25": {
     "eventID": "max-mondays-2027-01-25",
     "found": false,
-    "fetchedAt": "2026-12-17T13:01:25.980Z",
+    "fetchedAt": "2026-12-18T21:58:28.853Z",
     "confidence": 1
   },
   "raidhour20270113": {
     "eventID": "raidhour20270113",
     "found": false,
-    "fetchedAt": "2026-12-17T13:01:25.980Z",
+    "fetchedAt": "2026-12-18T21:58:28.853Z",
     "confidence": 1
   },
   "raidhour20270127": {
     "eventID": "raidhour20270127",
     "found": false,
-    "fetchedAt": "2026-12-17T13:01:25.980Z",
+    "fetchedAt": "2026-12-18T21:58:28.853Z",
     "confidence": 1
   },
   "gone-fishing-2027": {
     "eventID": "gone-fishing-2027",
-    "found": false,
-    "fetchedAt": "2026-12-17T13:01:25.980Z",
+    "found": true,
+    "title": "出門釣魚中",
+    "officialUrl": "https://pokemongo.com/zh-Hant/news/gone-fishing-2027",
+    "fetchedAt": "2026-12-18T21:58:28.853Z",
     "confidence": 1
   },
   "raikou-entei-suicune-in-5-star-raid-battles-january-2027": {
     "eventID": "raikou-entei-suicune-in-5-star-raid-battles-january-2027",
     "found": false,
-    "fetchedAt": "2026-12-17T13:01:25.980Z",
+    "fetchedAt": "2026-12-18T21:58:28.853Z",
     "confidence": 1
   },
   "pokemonspotlighthour2027-01-28": {
     "eventID": "pokemonspotlighthour2027-01-28",
     "found": false,
-    "fetchedAt": "2026-12-17T13:01:25.980Z",
+    "fetchedAt": "2026-12-18T21:58:28.853Z",
     "confidence": 1
   },
   "mega-steelix-in-mega-raids-january-2027": {
     "eventID": "mega-steelix-in-mega-raids-january-2027",
     "found": false,
-    "fetchedAt": "2026-12-17T13:01:25.980Z",
+    "fetchedAt": "2026-12-18T21:58:28.853Z",
     "confidence": 1
   },
   "shadow-palkia-in-shadow-raids-january-2027": {
     "eventID": "shadow-palkia-in-shadow-raids-january-2027",
     "found": false,
-    "fetchedAt": "2026-12-17T13:01:25.980Z",
+    "fetchedAt": "2026-12-18T21:58:28.853Z",
     "confidence": 1
   },
   "reshiram-in-5-star-raid-battles-january-2027": {
     "eventID": "reshiram-in-5-star-raid-battles-january-2027",
     "found": false,
-    "fetchedAt": "2026-12-17T13:01:25.980Z",
+    "fetchedAt": "2026-12-18T21:58:28.853Z",
     "confidence": 1
   },
   "froslass-super-mega-raid-day-2027": {
