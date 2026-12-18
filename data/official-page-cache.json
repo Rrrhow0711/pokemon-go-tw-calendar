@@ -1778,5 +1778,11 @@
     "officialUrl": "https://pokemongo.com/zh-Hant/news/froslass-super-mega-raid-day-2027",
     "fetchedAt": "2026-12-17T22:03:37.886Z",
     "confidence": 1
+  },
+  "gigantamax-inteleon-max-battle-day-makeup": {
+    "eventID": "gigantamax-inteleon-max-battle-day-makeup",
+    "found": false,
+    "fetchedAt": "2026-12-18T12:43:40.233Z",
+    "confidence": 1
   }
 }

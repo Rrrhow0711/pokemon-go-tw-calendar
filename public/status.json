@@ -1,11 +1,11 @@
 {
-  "lastSuccessfulUpdate": "2026-12-18T05:20:51.715Z",
-  "sourceEventCount": 75,
-  "generatedEventCount": 75,
+  "lastSuccessfulUpdate": "2026-12-18T12:43:40.130Z",
+  "sourceEventCount": 76,
+  "generatedEventCount": 76,
   "officialTranslationCount": 8,
   "ruleTranslationCount": 0,
   "modelTranslationCount": 2,
-  "fallbackCount": 65,
+  "fallbackCount": 66,
   "warnings": [
     "第 1 筆活動格式異常，已跳過：Invalid input: expected string, received null",
     "第 2 筆活動格式異常，已跳過：Invalid input: expected string, received null",
