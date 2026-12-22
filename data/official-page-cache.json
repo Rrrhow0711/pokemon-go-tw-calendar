@@ -1784,7 +1784,7 @@
   "gigantamax-inteleon-max-battle-day-makeup": {
     "eventID": "gigantamax-inteleon-max-battle-day-makeup",
     "found": false,
-    "fetchedAt": "2026-12-20T17:21:21.013Z",
+    "fetchedAt": "2026-12-22T00:34:15.694Z",
     "confidence": 1
   },
   "go-pass-january-2027": {
@@ -1793,6 +1793,12 @@
     "title": "GO Pass：1月",
     "officialUrl": "https://pokemongo.com/zh-Hant/news/go-pass-january-2027",
     "fetchedAt": "2026-12-19T05:10:28.675Z",
+    "confidence": 1
+  },
+  "gigantamax-toxtricity-max-battle-day-2027": {
+    "eventID": "gigantamax-toxtricity-max-battle-day-2027",
+    "found": false,
+    "fetchedAt": "2026-12-22T00:34:15.694Z",
     "confidence": 1
   }
 }
