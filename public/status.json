@@ -1,13 +1,14 @@
 {
-  "lastSuccessfulUpdate": "2026-12-22T13:59:16.591Z",
-  "sourceEventCount": 74,
-  "generatedEventCount": 74,
+  "lastSuccessfulUpdate": "2026-12-22T23:05:14.840Z",
+  "sourceEventCount": 73,
+  "generatedEventCount": 73,
   "officialTranslationCount": 9,
   "ruleTranslationCount": 0,
   "modelTranslationCount": 2,
-  "fallbackCount": 63,
+  "fallbackCount": 62,
   "warnings": [
     "第 1 筆活動格式異常，已跳過：Invalid input: expected string, received null",
+    "第 2 筆活動格式異常，已跳過：Invalid input: expected string, received null",
     "GitHub Models 無法使用，已採安全備援：Unexpected token 'O', \"OK\r\n\" is not valid JSON"
   ],
   "sourceUrl": "https://raw.githubusercontent.com/bigfoott/ScrapedDuck/data/events.json",
