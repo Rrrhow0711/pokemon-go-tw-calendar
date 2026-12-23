@@ -1784,7 +1784,7 @@
   "gigantamax-inteleon-max-battle-day-makeup": {
     "eventID": "gigantamax-inteleon-max-battle-day-makeup",
     "found": false,
-    "fetchedAt": "2026-12-22T00:34:15.694Z",
+    "fetchedAt": "2026-12-23T05:59:29.697Z",
     "confidence": 1
   },
   "go-pass-january-2027": {
@@ -1798,7 +1798,7 @@
   "gigantamax-toxtricity-max-battle-day-2027": {
     "eventID": "gigantamax-toxtricity-max-battle-day-2027",
     "found": false,
-    "fetchedAt": "2026-12-22T00:34:15.694Z",
+    "fetchedAt": "2026-12-23T05:59:29.697Z",
     "confidence": 1
   }
 }
