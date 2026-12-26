@@ -1,11 +1,11 @@
 {
-  "lastSuccessfulUpdate": "2026-12-25T22:53:53.057Z",
-  "sourceEventCount": 69,
-  "generatedEventCount": 69,
+  "lastSuccessfulUpdate": "2026-12-26T05:51:53.875Z",
+  "sourceEventCount": 68,
+  "generatedEventCount": 68,
   "officialTranslationCount": 9,
   "ruleTranslationCount": 0,
   "modelTranslationCount": 2,
-  "fallbackCount": 58,
+  "fallbackCount": 57,
   "warnings": [
     "第 1 筆活動格式異常，已跳過：Invalid input: expected string, received null",
     "GitHub Models 無法使用，已採安全備援：Unexpected token 'O', \"OK\r\n\" is not valid JSON"
